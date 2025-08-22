@@ -1,0 +1,5 @@
+{
+  "name": "REPORTE DE COBRANZAS SVE",
+  "description": "Una aplicación web de panel de control para visualizar y analizar informes de cobranza de archivos Excel, con KPIs, gráficos interactivos y tablas de datos filtrables.",
+  "requestFramePermissions": []
+}
